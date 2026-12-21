@@ -10,21 +10,31 @@
     ]
   },
   {
-    "objectID": "index.html#dashboard-topik",
-    "href": "index.html#dashboard-topik",
+    "objectID": "index.html#biodata-profil-penulis",
+    "href": "index.html#biodata-profil-penulis",
     "title": "",
-    "section": "Dashboard Topik",
-    "text": "Dashboard Topik\n\n\n01 / FISIKA TEORI\n\nFisika Teori\nMekanika analitik, prinsip variasional, elektrodinamika klasik, serta landasan mekanika kuantum dan teori medan.\nBuka Materi\n\n\n\n02 / QUANTUM COMPUTING\n\nQuantum Computing\nRuang Hilbert qubit, gerbang logika kuantum, sirkuit, keterbelitan (entanglement), dan algoritma kuantum dasar.\nBuka Materi",
+    "section": "Biodata & Profil Penulis",
+    "text": "Biodata & Profil Penulis\n\n\nPROFIL & AFILIASI\n\n\nNama\n\n\nMahadri Nabiel Brahmana (Nabiel)\n\n\nAfiliasi\n\n\nS1 Fisika Teori — Institut Teknologi Sepuluh Nopember (ITS), Semester 7\n\n\nOrganisasi\n\n\nKepala Departemen Kajian & Ristek, BEM FSAD ITS\n\n\nFokus Saat Ini\n\n\nSkripsi 3-qubit quantum ansatz (SO(4)/SO(2) vs Ising/QUBO) untuk optimisasi portofolio\n\n\n\n\nMINAT RISET & EKSPLORASI\n\nTheoretical Physics Quantum Computing Quantum Finance Lie Algebra Nuclear & Medical Physics Neuroscience",
     "crumbs": [
       "Home & Dashboard"
     ]
   },
   {
-    "objectID": "index.html#to-do-target-belajar",
-    "href": "index.html#to-do-target-belajar",
+    "objectID": "index.html#dashboard-topik",
+    "href": "index.html#dashboard-topik",
     "title": "",
-    "section": "To Do / Target Belajar",
-    "text": "To Do / Target Belajar\n\nSiapkan kerangka repositori Quarto & tema Minimalist Editorial Monochrome\nTulis catatan pengantar Prinsip Aksi Terkecil (01-fisika-teori)\nTulis catatan pengantar Qubit & Ruang Hilbert (02-quantum-computing)\nLanjutkan bab Formulasi Hamiltonian & Braket Poisson\nImplementasikan simulasi gerbang Bell State menggunakan Python / Qiskit",
+    "section": "Dashboard Topik",
+    "text": "Dashboard Topik\n\n\n01 / FISIKA TEORI\n\n01. Fisika Teori\nCatatan mata kuliah inti, penurunan matematis, dan kajian teori.\nBuka Catatan\n\n\n\n02 / QUANTUM COMPUTING\n\n02. Quantum Computing\nQiskit, Qrisp, sirkuit kuantum, dan catatan optimisasi portofolio.\nBuka Catatan",
+    "crumbs": [
+      "Home & Dashboard"
+    ]
+  },
+  {
+    "objectID": "index.html#to-do-fokus-belajar",
+    "href": "index.html#to-do-fokus-belajar",
+    "title": "",
+    "section": "To Do / Fokus Belajar",
+    "text": "To Do / Fokus Belajar\n\n\nSetup situs Quarto & auto-deploy GitHub Pages\nMerapikan catatan penurunan ansatz SO(4) dan SO(2)\nMenambahkan catatan dasar Aljabar Lie & grup Lorentz\nMelengkapi materi Quantum Information",
     "crumbs": [
       "Home & Dashboard"
     ]
