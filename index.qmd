@@ -1,17 +1,57 @@
 ---
-pagetitle: "Catatan Kuliah — Minimalist Editorial"
+pagetitle: "Theoretical Physics Notes"
 toc: false
 number-sections: false
 ---
 
-::: {.dot-grid-bg}
-[ARSIP AKADEMIK & CATATAN KULIAH]{.hero-kicker}
+```{=html}
+<section class="dot-grid-bg hero-editorial">
+  <div class="hero-content">
+    <span class="hero-kicker">ARSIP AKADEMIK &amp; CATATAN RISET</span>
+    <h1 class="hero-title">Theoretical Physics Notes</h1>
+    <p class="hero-subtitle">Catatan terstruktur, penurunan matematis, dan eksplorasi komputasi seputar Fisika Teori, Aljabar Lie, Komputasi Kuantum, dan Fisika Medis.</p>
+    <a href="01-fisika-teori/materi/01-pengantar.html" class="btn-editorial">MULAI MEMBACA</a>
+  </div>
+  <div class="hero-blob" aria-hidden="true">
+    <svg viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
+      <path d="M168.4,-32.6C188.6,12.5,155.1,87.4,100.3,125.1C45.5,162.8,-30.6,163.3,-83.4,126.7C-136.2,90.1,-165.7,16.4,-146.9,-27.9C-128.1,-72.2,-61,-87.1,2.6,-88C66.2,-88.9,148.2,-77.7,168.4,-32.6Z" transform="translate(110 110) scale(0.92)" />
+    </svg>
+  </div>
+</section>
+```
 
-<h1 class="hero-title">Catatan Kuliah &amp; Derivasi Rumus</h1>
+## Biodata & Profil Penulis
 
-<p class="hero-subtitle">Kumpulan catatan terstruktur, penurunan matematis, dan eksperimen komputasi untuk Fisika Teori serta Komputasi Kuantum—disusun dengan estetika editorial monokrom yang bersih dan fokus pada keterbacaan.</p>
+::: {.profile-grid}
 
-[Mulai Membaca](01-fisika-teori/materi/01-pengantar.html){.btn-editorial}
+::: {.editorial-card .profile-card}
+[PROFIL & AFILIASI]{.card-kicker}
+
+<dl class="profile-list">
+  <dt>Nama</dt>
+  <dd>Mahadri Nabiel Brahmana (Nabiel)</dd>
+  <dt>Afiliasi</dt>
+  <dd>S1 Fisika Teori — Institut Teknologi Sepuluh Nopember (ITS), Semester 7</dd>
+  <dt>Organisasi</dt>
+  <dd>Kepala Departemen Kajian &amp; Ristek, BEM FSAD ITS</dd>
+  <dt>Fokus Saat Ini</dt>
+  <dd>Skripsi 3-qubit quantum ansatz ($SO(4)/SO(2)$ vs Ising/QUBO) untuk optimisasi portofolio</dd>
+</dl>
+:::
+
+::: {.editorial-card .profile-card}
+[MINAT RISET & EKSPLORASI]{.card-kicker}
+
+::: {.tag-list}
+[Theoretical Physics]{.tag-pill}
+[Quantum Computing]{.tag-pill}
+[Quantum Finance]{.tag-pill}
+[Lie Algebra]{.tag-pill}
+[Nuclear &amp; Medical Physics]{.tag-pill}
+[Neuroscience]{.tag-pill}
+:::
+:::
+
 :::
 
 ## Dashboard Topik
@@ -21,27 +61,28 @@ number-sections: false
 ::: {.editorial-card}
 [01 / FISIKA TEORI]{.card-kicker}
 
-### Fisika Teori
-Mekanika analitik, prinsip variasional, elektrodinamika klasik, serta landasan mekanika kuantum dan teori medan.
+### 01. Fisika Teori
+Catatan mata kuliah inti, penurunan matematis, dan kajian teori.
 
-[Buka Materi](01-fisika-teori/materi/01-pengantar.html){.btn-editorial}
+[Buka Catatan](01-fisika-teori/materi/01-pengantar.qmd){.btn-editorial}
 :::
 
 ::: {.editorial-card}
 [02 / QUANTUM COMPUTING]{.card-kicker}
 
-### Quantum Computing
-Ruang Hilbert qubit, gerbang logika kuantum, sirkuit, keterbelitan (*entanglement*), dan algoritma kuantum dasar.
+### 02. Quantum Computing
+Qiskit, Qrisp, sirkuit kuantum, dan catatan optimisasi portofolio.
 
-[Buka Materi](02-quantum-computing/materi/01-pengantar.html){.btn-editorial}
+[Buka Catatan](02-quantum-computing/materi/01-pengantar.qmd){.btn-editorial}
 :::
 
 :::
 
-## To Do / Target Belajar
+## To Do / Fokus Belajar
 
-- [x] Siapkan kerangka repositori Quarto & tema *Minimalist Editorial Monochrome*
-- [x] Tulis catatan pengantar Prinsip Aksi Terkecil (`01-fisika-teori`)
-- [x] Tulis catatan pengantar Qubit & Ruang Hilbert (`02-quantum-computing`)
-- [ ] Lanjutkan bab Formulasi Hamiltonian & Braket Poisson
-- [ ] Implementasikan simulasi gerbang Bell State menggunakan Python / Qiskit
+::: {.editorial-checklist}
+- [x] Setup situs Quarto &amp; auto-deploy GitHub Pages
+- [ ] Merapikan catatan penurunan ansatz `SO(4)` dan `SO(2)`
+- [ ] Menambahkan catatan dasar Aljabar Lie &amp; grup Lorentz
+- [ ] Melengkapi materi *Quantum Information*
+:::
