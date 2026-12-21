@@ -1,0 +1,58 @@
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const tocLinks = Array.from(
+    document.querySelectorAll("#TOC a[href^='#'], nav[role='doc-toc'] a[href^='#']")
+  );
+  if (tocLinks.length === 0) return;
+
+  const sectionMap = tocLinks
+    .map((link) => {
+      const id = decodeURIComponent(link.getAttribute("href").slice(1));
+      const target = document.getElementById(id);
+      return target ? { link, target } : null;
+    })
+    .filter(Boolean);
+
+  if (sectionMap.length === 0) return;
+
+  let activeLink = null;
+  function setActive(link) {
+    if (activeLink === link) return;
+    tocLinks.forEach((el) => el.classList.remove("ed-toc-active"));
+    if (link) {
+      link.classList.add("ed-toc-active");
+    }
+    activeLink = link;
+  }
+
+  function updateActiveOnScroll() {
+    const scrollPos = window.scrollY + 120;
+    let current = sectionMap[0].link;
+    for (const item of sectionMap) {
+      if (item.target.offsetTop <= scrollPos) {
+        current = item.link;
+      } else {
+        break;
+      }
+    }
+    setActive(current);
+  }
+
+  let ticking = false;
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!ticking) {
+        window.requestAnimationFrame(function () {
+          updateActiveOnScroll();
+          ticking = false;
+        });
+        ticking = true;
+      }
+    },
+    { passive: true }
+  );
+
+  updateActiveOnScroll();
+});
+</script>

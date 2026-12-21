@@ -1,0 +1,48 @@
+---
+title: "Judul Catatan"
+subtitle: "Subjudul singkat atau konteks pertemuan"
+author: "Nama Penulis"
+date: last-modified
+categories: [topik, subtopik]
+---
+
+## Intisari / Tujuan
+
+::: {.callout-note}
+Ringkasan singkat mengenai tujuan pembelajaran dan ide utama dari catatan ini.
+:::
+
+- Poin kunci pertama.
+- Poin kunci kedua.
+
+## Konsep Utama & Penurunan Matematis
+
+Uraikan konsep utama serta penurunan matematis secara sistematis di sini:
+
+$$
+S[q] = \int_{t_1}^{t_2} L(q, \dot{q}, t)\, dt
+$$
+
+## Contoh / Implementasi
+
+### Contoh Soal
+
+Tuliskan contoh soal beserta langkah penyelesaiannya.
+
+::: {.callout-tip collapse="true"}
+## Pembahasan
+Langkah-langkah penyelesaian ringkas dan jelas.
+:::
+
+### Implementasi Kode
+
+```python
+import numpy as np
+
+print("Siap untuk komputasi numerik.")
+```
+
+## Referensi
+
+- Referensi 1 (Buku / Paper).
+- Referensi 2 (Catatan Kuliah Terkait).

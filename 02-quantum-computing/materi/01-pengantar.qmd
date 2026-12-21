@@ -1,0 +1,63 @@
+---
+title: "Pengantar Quantum Computing"
+subtitle: "Qubit, Superposisi, dan Ruang Hilbert"
+author: "Catatan Kuliah"
+date: last-modified
+categories: [quantum-computing, qubit]
+---
+
+## Intisari / Tujuan
+
+::: {.callout-note}
+Catatan ini memperkenalkan unit dasar informasi kuantum—**qubit**—beserta representasi matematisnya dalam ruang Hilbert kompleks dua dimensi $\mathbb{C}^2$.
+:::
+
+- Membedakan bit klasik $\{0, 1\}$ dengan keadaan qubit $|\psi\rangle \in \mathbb{C}^2$.
+- Memahami syarat normalisasi dan interpretasi probabilistik pengukuran.
+
+## Konsep Utama & Penurunan Matematis
+
+Sebuah qubit berada dalam superposisi linier dari dua keadaan basis komputasi $|0\rangle$ dan $|1\rangle$:
+
+$$
+|\psi\rangle = \alpha|0\rangle + \beta|1\rangle, \qquad \alpha, \beta \in \mathbb{C}
+$$
+
+dengan kondisi normalisasi probabilitas total:
+
+$$
+|\alpha|^2 + |\beta|^2 = 1
+$$
+
+Ketika diukur pada basis komputasi, sistem kolaps ke $|0\rangle$ dengan peluang $|\alpha|^2$ dan ke $|1\rangle$ dengan peluang $|\beta|^2$.
+
+## Contoh / Implementasi
+
+### Contoh Soal
+
+Tentukan hasil aksi gerbang Hadamard $H = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$ pada keadaan awal $|0\rangle$.
+
+::: {.callout-tip collapse="true"}
+## Pembahasan
+$$
+H|0\rangle = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}\begin{pmatrix} 1 \\ 0 \end{pmatrix} = \frac{|0\rangle + |1\rangle}{\sqrt{2}} = |+\rangle
+$$
+
+Peluang mengukur $|0\rangle$ maupun $|1\rangle$ masing-masing adalah $\left|\frac{1}{\sqrt{2}}\right|^2 = \frac{1}{2}$.
+:::
+
+### Implementasi Kode
+
+```python
+import numpy as np
+
+ket_0 = np.array([[1], [0]], dtype=complex)
+H = (1 / np.sqrt(2)) * np.array([[1, 1], [1, -1]], dtype=complex)
+ket_plus = H @ ket_0
+print("Keadaan |+>:\n", ket_plus)
+```
+
+## Referensi
+
+- Nielsen, M. A., & Chuang, I. L. *Quantum Computation and Quantum Information*.
+- Preskill, J. *Lecture Notes for Ph219/CS219: Quantum Information*.

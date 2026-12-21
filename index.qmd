@@ -1,0 +1,47 @@
+---
+pagetitle: "Catatan Kuliah — Minimalist Editorial"
+toc: false
+number-sections: false
+---
+
+::: {.dot-grid-bg}
+[ARSIP AKADEMIK & CATATAN KULIAH]{.hero-kicker}
+
+<h1 class="hero-title">Catatan Kuliah &amp; Derivasi Rumus</h1>
+
+<p class="hero-subtitle">Kumpulan catatan terstruktur, penurunan matematis, dan eksperimen komputasi untuk Fisika Teori serta Komputasi Kuantum—disusun dengan estetika editorial monokrom yang bersih dan fokus pada keterbacaan.</p>
+
+[Mulai Membaca](01-fisika-teori/materi/01-pengantar.html){.btn-editorial}
+:::
+
+## Dashboard Topik
+
+::: {.editorial-grid}
+
+::: {.editorial-card}
+[01 / FISIKA TEORI]{.card-kicker}
+
+### Fisika Teori
+Mekanika analitik, prinsip variasional, elektrodinamika klasik, serta landasan mekanika kuantum dan teori medan.
+
+[Buka Materi](01-fisika-teori/materi/01-pengantar.html){.btn-editorial}
+:::
+
+::: {.editorial-card}
+[02 / QUANTUM COMPUTING]{.card-kicker}
+
+### Quantum Computing
+Ruang Hilbert qubit, gerbang logika kuantum, sirkuit, keterbelitan (*entanglement*), dan algoritma kuantum dasar.
+
+[Buka Materi](02-quantum-computing/materi/01-pengantar.html){.btn-editorial}
+:::
+
+:::
+
+## To Do / Target Belajar
+
+- [x] Siapkan kerangka repositori Quarto & tema *Minimalist Editorial Monochrome*
+- [x] Tulis catatan pengantar Prinsip Aksi Terkecil (`01-fisika-teori`)
+- [x] Tulis catatan pengantar Qubit & Ruang Hilbert (`02-quantum-computing`)
+- [ ] Lanjutkan bab Formulasi Hamiltonian & Braket Poisson
+- [ ] Implementasikan simulasi gerbang Bell State menggunakan Python / Qiskit

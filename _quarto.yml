@@ -1,0 +1,45 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "01-fisika-teori/**/*.qmd"
+    - "02-quantum-computing/**/*.qmd"
+    - "!templates/**"
+
+website:
+  title: "Catatan Kuliah"
+  description: "Arsip catatan kuliah Fisika Teori & Komputasi Kuantum bergaya Minimalist Editorial Monochrome."
+  page-navigation: true
+  bread-crumbs: true
+  sidebar:
+    style: "docked"
+    search: true
+    background: light
+    collapse-level: 2
+    contents:
+      - text: "Home & Dashboard"
+        href: index.qmd
+      - section: "01. Fisika Teori"
+        contents:
+          - auto: "01-fisika-teori/materi/*.qmd"
+      - section: "02. Quantum Computing"
+        contents:
+          - auto: "02-quantum-computing/materi/*.qmd"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles/editorial-light.scss]
+      dark: [darkly, styles/editorial-dark.scss]
+    css: styles/editorial-common.css
+    toc: true
+    toc-depth: 3
+    toc-location: right
+    number-sections: true
+    html-math-method: katex
+    code-fold: true
+    code-tools: true
+    code-overflow: wrap
+    link-external-newwindow: true
+    include-after-body: styles/toc-scrollspy.html

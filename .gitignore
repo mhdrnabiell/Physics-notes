@@ -1,0 +1,28 @@
+# Quarto build & cache
+/_site/
+/.quarto/
+/_freeze/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+
+# R / Knitr
+.Rhistory
+.RData
+.Rproj.user/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+**/*.quarto_ipynb

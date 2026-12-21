@@ -1,0 +1,54 @@
+/*-- scss:defaults --*/
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+$body-bg: #FFFFFF;
+$body-color: #111111;
+$primary: #0E0E0E;
+$secondary: #F3F3F5;
+$border-color: #E5E5E5;
+$link-color: #0E0E0E;
+$link-hover-color: #444444;
+$headings-color: #0E0E0E;
+$code-bg: #F3F3F5;
+$code-color: #111111;
+
+/*-- scss:rules --*/
+
+:root {
+  --ed-bg: #FFFFFF;
+  --ed-text: #111111;
+  --ed-muted: #52525B;
+  --ed-hero-subtitle: #4B5563;
+  --ed-primary: #0E0E0E;
+  --ed-surface: #F3F3F5;
+  --ed-border: #E5E5E5;
+  --ed-dot: rgba(17, 17, 17, 0.14);
+  --ed-btn-bg: #0E0E0E;
+  --ed-btn-text: #FFFFFF;
+  --ed-btn-hover: #27272A;
+}
+
+body {
+  background-color: #FFFFFF;
+  color: #111111;
+}
+
+.sidebar {
+  background-color: #FFFFFF !important;
+  border-right: 1px solid #E5E5E5;
+}
+
+.sidebar nav[role="doc-toc"] ul > li > a,
+#TOC a {
+  color: #52525B;
+}
+
+.editorial-card {
+  background-color: #F3F3F5;
+  border: 1px solid #E5E5E5;
+}
+
+.editorial-card:hover {
+  border-color: #0E0E0E;
+}
