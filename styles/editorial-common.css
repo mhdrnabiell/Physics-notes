@@ -1,0 +1,262 @@
+/* ==========================================================================
+   Minimalist Editorial Monochrome Styling (Common Light & Dark)
+   ========================================================================== */
+
+:root {
+  --ed-font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --ed-font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --ed-font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+body {
+  font-family: var(--ed-font-sans);
+  font-size: 1rem;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+main.content {
+  max-width: 74ch;
+}
+
+/* Editorial Serif Headings */
+h1, h2, h3, .navbar-brand, .title, .sidebar-title {
+  font-family: var(--ed-font-serif);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+h1, .title {
+  font-weight: 800;
+  font-size: 2.35rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 1.65rem;
+  margin-top: 2.25rem;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--ed-border, #E5E5E5);
+}
+
+h3 {
+  font-weight: 600;
+  font-size: 1.25rem;
+  margin-top: 1.6rem;
+  margin-bottom: 0.6rem;
+}
+
+.subtitle {
+  font-family: var(--ed-font-sans);
+  font-size: 1.08rem;
+  font-weight: 400;
+  color: var(--ed-muted, #52525B);
+  margin-top: 0.2rem;
+}
+
+/* Sidebar & TOC */
+.sidebar {
+  font-family: var(--ed-font-sans);
+  font-size: 0.9rem;
+}
+
+.sidebar-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+#TOC ul > li > a.active,
+#TOC a.ed-toc-active,
+nav[role="doc-toc"] ul > li > a.active,
+nav[role="doc-toc"] a.ed-toc-active {
+  font-weight: 600;
+  color: var(--ed-primary, #0E0E0E) !important;
+  border-left: 2px solid var(--ed-primary, #0E0E0E);
+  padding-left: 0.65rem;
+}
+
+/* Dot-Grid Utility for Hero / Header */
+.dot-grid-bg {
+  background-image: radial-gradient(var(--ed-dot, rgba(17, 17, 17, 0.14)) 1px, transparent 1px);
+  background-size: 18px 18px;
+  border: 1px solid var(--ed-border, #E5E5E5);
+  padding: 2rem 2rem;
+  margin-bottom: 1.75rem;
+}
+
+.dot-grid-bg h1,
+.dot-grid-bg .hero-title {
+  font-family: var(--ed-font-serif);
+  font-weight: 700;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-top: 0;
+  margin-bottom: 0.65rem;
+}
+
+.dot-grid-bg .hero-subtitle {
+  font-family: var(--ed-font-sans);
+  font-size: 1.02rem;
+  font-weight: 400;
+  color: var(--ed-hero-subtitle, #4B5563);
+  max-width: 560px;
+  line-height: 1.6;
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+}
+
+.dot-grid-bg .hero-kicker {
+  font-family: var(--ed-font-sans);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--ed-muted, #52525B);
+  margin-bottom: 0.55rem;
+  display: block;
+}
+
+/* Editorial Cards & Grid */
+.editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  margin: 1.25rem 0 2.25rem;
+}
+
+.editorial-card {
+  border-radius: 2px;
+  padding: 1.5rem;
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.editorial-card:hover {
+  transform: translateY(-2px);
+}
+
+.editorial-card .card-kicker {
+  font-family: var(--ed-font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--ed-muted, #52525B);
+  margin-bottom: 0.4rem;
+  display: block;
+}
+
+.editorial-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 1.35rem;
+}
+
+.editorial-card p {
+  font-size: 0.94rem;
+  color: var(--ed-muted, #52525B);
+  margin-bottom: 1.15rem;
+}
+
+/* Solid Monochrome Editorial Button */
+.btn-editorial {
+  display: inline-block;
+  background-color: var(--ed-btn-bg, #0E0E0E);
+  color: var(--ed-btn-text, #FFFFFF) !important;
+  font-family: var(--ed-font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding: 0.72rem 1.35rem;
+  border: 1px solid var(--ed-btn-bg, #0E0E0E);
+  border-radius: 0;
+  text-decoration: none !important;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.btn-editorial:hover {
+  background-color: var(--ed-btn-hover, #27272A);
+  border-color: var(--ed-btn-hover, #27272A);
+  transform: translateY(-1px);
+}
+
+/* Callouts (Monochrome Editorial) */
+.callout {
+  border-radius: 0;
+  border: 1px solid var(--ed-border, #E5E5E5);
+  border-left: 4px solid var(--ed-primary, #0E0E0E);
+  background-color: var(--ed-surface, #F3F3F5);
+  box-shadow: none;
+  margin: 1.5rem 0;
+}
+
+.callout-header {
+  font-family: var(--ed-font-sans);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+/* Monochrome Sharp Checklists */
+ul.task-list {
+  list-style: none;
+  padding-left: 0.25rem;
+}
+
+ul.task-list li {
+  margin-bottom: 0.55rem;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+input[type="checkbox"].task-list-item-checkbox,
+.task-list-item input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 1.05rem;
+  height: 1.05rem;
+  border: 1.5px solid var(--ed-primary, #0E0E0E);
+  border-radius: 0;
+  background-color: transparent;
+  display: inline-grid;
+  place-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+input[type="checkbox"].task-list-item-checkbox:checked,
+.task-list-item input[type="checkbox"]:checked {
+  background-color: var(--ed-primary, #0E0E0E);
+}
+
+input[type="checkbox"].task-list-item-checkbox:checked::before,
+.task-list-item input[type="checkbox"]:checked::before {
+  content: "";
+  width: 0.55rem;
+  height: 0.32rem;
+  border-left: 2px solid var(--ed-btn-text, #FFFFFF);
+  border-bottom: 2px solid var(--ed-btn-text, #FFFFFF);
+  transform: rotate(-45deg) translate(1px, -1px);
+}
+
+/* Math & Code */
+.katex-display {
+  margin: 1.35rem 0;
+  padding: 0.4rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+code, pre {
+  font-family: var(--ed-font-mono);
+  font-size: 0.88em;
+}
+
+pre.sourceCode {
+  border-radius: 2px;
+  border: 1px solid var(--ed-border, #E5E5E5);
+}

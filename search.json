@@ -1,0 +1,142 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "",
+    "section": "",
+    "text": "Code",
+    "crumbs": [
+      "Home & Dashboard"
+    ]
+  },
+  {
+    "objectID": "index.html#dashboard-topik",
+    "href": "index.html#dashboard-topik",
+    "title": "",
+    "section": "Dashboard Topik",
+    "text": "Dashboard Topik\n\n\n01 / FISIKA TEORI\n\nFisika Teori\nMekanika analitik, prinsip variasional, elektrodinamika klasik, serta landasan mekanika kuantum dan teori medan.\nBuka Materi\n\n\n\n02 / QUANTUM COMPUTING\n\nQuantum Computing\nRuang Hilbert qubit, gerbang logika kuantum, sirkuit, keterbelitan (entanglement), dan algoritma kuantum dasar.\nBuka Materi",
+    "crumbs": [
+      "Home & Dashboard"
+    ]
+  },
+  {
+    "objectID": "index.html#to-do-target-belajar",
+    "href": "index.html#to-do-target-belajar",
+    "title": "",
+    "section": "To Do / Target Belajar",
+    "text": "To Do / Target Belajar\n\nSiapkan kerangka repositori Quarto & tema Minimalist Editorial Monochrome\nTulis catatan pengantar Prinsip Aksi Terkecil (01-fisika-teori)\nTulis catatan pengantar Qubit & Ruang Hilbert (02-quantum-computing)\nLanjutkan bab Formulasi Hamiltonian & Braket Poisson\nImplementasikan simulasi gerbang Bell State menggunakan Python / Qiskit",
+    "crumbs": [
+      "Home & Dashboard"
+    ]
+  },
+  {
+    "objectID": "01-fisika-teori/materi/01-pengantar.html",
+    "href": "01-fisika-teori/materi/01-pengantar.html",
+    "title": "Pengantar Fisika Teori",
+    "section": "",
+    "text": "Note\n\n\n\nCatatan pembuka ini merangkum bagaimana dinamika sistem fisika dirumuskan melalui prinsip variasional (Principle of Least Action) sebagai alternatif yang lebih umum dibanding formulasi gaya Newtonian.\n\n\n\nMemahami definisi fungsional aksi S[q].\nMenurunkan persamaan Euler-Lagrange dari syarat stasioner \\delta S = 0.",
+    "crumbs": [
+      "01. Fisika Teori",
+      "Pengantar Fisika Teori"
+    ]
+  },
+  {
+    "objectID": "01-fisika-teori/materi/01-pengantar.html#intisari-tujuan",
+    "href": "01-fisika-teori/materi/01-pengantar.html#intisari-tujuan",
+    "title": "Pengantar Fisika Teori",
+    "section": "",
+    "text": "Note\n\n\n\nCatatan pembuka ini merangkum bagaimana dinamika sistem fisika dirumuskan melalui prinsip variasional (Principle of Least Action) sebagai alternatif yang lebih umum dibanding formulasi gaya Newtonian.\n\n\n\nMemahami definisi fungsional aksi S[q].\nMenurunkan persamaan Euler-Lagrange dari syarat stasioner \\delta S = 0.",
+    "crumbs": [
+      "01. Fisika Teori",
+      "Pengantar Fisika Teori"
+    ]
+  },
+  {
+    "objectID": "01-fisika-teori/materi/01-pengantar.html#konsep-utama-penurunan-matematis",
+    "href": "01-fisika-teori/materi/01-pengantar.html#konsep-utama-penurunan-matematis",
+    "title": "Pengantar Fisika Teori",
+    "section": "2 Konsep Utama & Penurunan Matematis",
+    "text": "2 Konsep Utama & Penurunan Matematis\nDiberikan koordinat umum q(t) dan Lagrangian L(q, \\dot{q}, t) = T - V. Fungsional aksi didefinisikan sebagai:\n\nS[q] = \\int_{t_1}^{t_2} L(q(t), \\dot{q}(t), t)\\, dt\n\nDengan melakukan variasi q(t) \\to q(t) + \\delta q(t) dengan syarat batas \\delta q(t_1) = \\delta q(t_2) = 0 serta integrasi parsial, kondisi stasioner \\delta S = 0 menghasilkan persamaan Euler-Lagrange:\n\n\\frac{d}{dt}\\left(\\frac{\\partial L}{\\partial \\dot{q}}\\right) - \\frac{\\partial L}{\\partial q} = 0",
+    "crumbs": [
+      "01. Fisika Teori",
+      "Pengantar Fisika Teori"
+    ]
+  },
+  {
+    "objectID": "01-fisika-teori/materi/01-pengantar.html#contoh-implementasi",
+    "href": "01-fisika-teori/materi/01-pengantar.html#contoh-implementasi",
+    "title": "Pengantar Fisika Teori",
+    "section": "3 Contoh / Implementasi",
+    "text": "3 Contoh / Implementasi\n\n3.1 Contoh Soal\nTinjau osilator harmonik 1D dengan massa m dan konstanta pegas k:\n\nL(x, \\dot{x}) = \\frac{1}{2}m\\dot{x}^2 - \\frac{1}{2}kx^2\n\n\n\n\n\n\n\nTipPembahasan\n\n\n\n\n\nSubstitusi ke persamaan Euler-Lagrange memberikan:\n\n\\frac{d}{dt}(m\\dot{x}) - (-kx) = 0 \\implies m\\ddot{x} + kx = 0\n\n\n\n\n\n\n3.2 Implementasi Kode\nimport numpy as np\n\nomega = 2.0\nt = np.linspace(0, 2 * np.pi, 100)\nx = np.cos(omega * t)\nprint(f\"Amplitudo awal: {x[0]:.2f}\")",
+    "crumbs": [
+      "01. Fisika Teori",
+      "Pengantar Fisika Teori"
+    ]
+  },
+  {
+    "objectID": "01-fisika-teori/materi/01-pengantar.html#referensi",
+    "href": "01-fisika-teori/materi/01-pengantar.html#referensi",
+    "title": "Pengantar Fisika Teori",
+    "section": "4 Referensi",
+    "text": "4 Referensi\n\nLandau, L. D., & Lifshitz, E. M. Mechanics (Course of Theoretical Physics, Vol. 1).\nGoldstein, H., Poole, C., & Safko, J. Classical Mechanics.",
+    "crumbs": [
+      "01. Fisika Teori",
+      "Pengantar Fisika Teori"
+    ]
+  },
+  {
+    "objectID": "02-quantum-computing/materi/01-pengantar.html",
+    "href": "02-quantum-computing/materi/01-pengantar.html",
+    "title": "Pengantar Quantum Computing",
+    "section": "",
+    "text": "Note\n\n\n\nCatatan ini memperkenalkan unit dasar informasi kuantum—qubit—beserta representasi matematisnya dalam ruang Hilbert kompleks dua dimensi \\mathbb{C}^2.\n\n\n\nMembedakan bit klasik \\{0, 1\\} dengan keadaan qubit |\\psi\\rangle \\in \\mathbb{C}^2.\nMemahami syarat normalisasi dan interpretasi probabilistik pengukuran.",
+    "crumbs": [
+      "02. Quantum Computing",
+      "Pengantar Quantum Computing"
+    ]
+  },
+  {
+    "objectID": "02-quantum-computing/materi/01-pengantar.html#intisari-tujuan",
+    "href": "02-quantum-computing/materi/01-pengantar.html#intisari-tujuan",
+    "title": "Pengantar Quantum Computing",
+    "section": "",
+    "text": "Note\n\n\n\nCatatan ini memperkenalkan unit dasar informasi kuantum—qubit—beserta representasi matematisnya dalam ruang Hilbert kompleks dua dimensi \\mathbb{C}^2.\n\n\n\nMembedakan bit klasik \\{0, 1\\} dengan keadaan qubit |\\psi\\rangle \\in \\mathbb{C}^2.\nMemahami syarat normalisasi dan interpretasi probabilistik pengukuran.",
+    "crumbs": [
+      "02. Quantum Computing",
+      "Pengantar Quantum Computing"
+    ]
+  },
+  {
+    "objectID": "02-quantum-computing/materi/01-pengantar.html#konsep-utama-penurunan-matematis",
+    "href": "02-quantum-computing/materi/01-pengantar.html#konsep-utama-penurunan-matematis",
+    "title": "Pengantar Quantum Computing",
+    "section": "2 Konsep Utama & Penurunan Matematis",
+    "text": "2 Konsep Utama & Penurunan Matematis\nSebuah qubit berada dalam superposisi linier dari dua keadaan basis komputasi |0\\rangle dan |1\\rangle:\n\n|\\psi\\rangle = \\alpha|0\\rangle + \\beta|1\\rangle, \\qquad \\alpha, \\beta \\in \\mathbb{C}\n\ndengan kondisi normalisasi probabilitas total:\n\n|\\alpha|^2 + |\\beta|^2 = 1\n\nKetika diukur pada basis komputasi, sistem kolaps ke |0\\rangle dengan peluang |\\alpha|^2 dan ke |1\\rangle dengan peluang |\\beta|^2.",
+    "crumbs": [
+      "02. Quantum Computing",
+      "Pengantar Quantum Computing"
+    ]
+  },
+  {
+    "objectID": "02-quantum-computing/materi/01-pengantar.html#contoh-implementasi",
+    "href": "02-quantum-computing/materi/01-pengantar.html#contoh-implementasi",
+    "title": "Pengantar Quantum Computing",
+    "section": "3 Contoh / Implementasi",
+    "text": "3 Contoh / Implementasi\n\n3.1 Contoh Soal\nTentukan hasil aksi gerbang Hadamard H = \\frac{1}{\\sqrt{2}}\\begin{pmatrix} 1 & 1 \\\\ 1 & -1 \\end{pmatrix} pada keadaan awal |0\\rangle.\n\n\n\n\n\n\nTipPembahasan\n\n\n\n\n\n\nH|0\\rangle = \\frac{1}{\\sqrt{2}}\\begin{pmatrix} 1 & 1 \\\\ 1 & -1 \\end{pmatrix}\\begin{pmatrix} 1 \\\\ 0 \\end{pmatrix} = \\frac{|0\\rangle + |1\\rangle}{\\sqrt{2}} = |+\\rangle\n\nPeluang mengukur |0\\rangle maupun |1\\rangle masing-masing adalah \\left|\\frac{1}{\\sqrt{2}}\\right|^2 = \\frac{1}{2}.\n\n\n\n\n\n3.2 Implementasi Kode\nimport numpy as np\n\nket_0 = np.array([[1], [0]], dtype=complex)\nH = (1 / np.sqrt(2)) * np.array([[1, 1], [1, -1]], dtype=complex)\nket_plus = H @ ket_0\nprint(\"Keadaan |+&gt;:\\n\", ket_plus)",
+    "crumbs": [
+      "02. Quantum Computing",
+      "Pengantar Quantum Computing"
+    ]
+  },
+  {
+    "objectID": "02-quantum-computing/materi/01-pengantar.html#referensi",
+    "href": "02-quantum-computing/materi/01-pengantar.html#referensi",
+    "title": "Pengantar Quantum Computing",
+    "section": "4 Referensi",
+    "text": "4 Referensi\n\nNielsen, M. A., & Chuang, I. L. Quantum Computation and Quantum Information.\nPreskill, J. Lecture Notes for Ph219/CS219: Quantum Information.",
+    "crumbs": [
+      "02. Quantum Computing",
+      "Pengantar Quantum Computing"
+    ]
+  }
+]
